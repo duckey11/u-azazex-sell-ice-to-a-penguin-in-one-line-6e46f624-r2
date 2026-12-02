@@ -8,7 +8,7 @@ No dependencies, no network, no input.
 import os
 
 LINE = (
-    "This isn't just ice. It's the last cube of the iceberg that sank "
+    "This isn't just ice. It's the final cube of the iceberg that sank "
     "the Titanic, and your whole colony is still renting theirs."
 )
 
